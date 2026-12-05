@@ -8,7 +8,20 @@
 
 ---
 
-## Mods
+## ✅ Mods no ModHub / Live on ModHub
+
+Cada mod publicado tem o próprio repositório. **Envie o feedback lá:**
+Each live mod has its own repository. **Please send feedback there:**
+
+| Mod | ModHub (BR) | Repositório / Repository |
+|---|---|---|
+| Agro Realistic | Agro Realista | https://github.com/leboschiero/FS25_AgroRealistic |
+| Farm Limit Manager | Gerenciador de Limites Agrícolas | https://github.com/leboschiero/FS25_FarmLimitManager |
+
+## ⏳ Em breve / Coming soon
+
+Mods em análise no ModHub. Até ganharem repositório próprio, o feedback deles pode ser enviado aqui.
+Mods under ModHub review. Until they get their own repository, feedback can be sent here.
 
 | Mod | Português | Versão |
 |---|---|---|
