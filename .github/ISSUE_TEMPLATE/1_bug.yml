@@ -1,0 +1,77 @@
+name: "🐞 Relatar bug / Bug report"
+description: "Algo não funciona como deveria / Something is not working"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: "Mod"
+      options:
+        - Coffee Workers (Trabalhadores Do Café)
+        - Olive Workers (Trabalhadores Da Azeitona)
+        - Orange Workers (Trabalhadores Da Laranja)
+        - Orange Orchard (Pomar de Laranja)
+        - Extra Factory Products (Mais Produtos Nas Fábricas)
+        - Factory Expansion (Ampliação De Fábricas)
+        - Lizard AgriFly X8 Drone
+        - Municipal Tax (Imposto Municipal)
+        - Pallet Conveyor (Esteira Transportadora)
+        - Precision Paint Brush (Pincel De Pintura De Precisão)
+        - Stock Alerts (Alertas De Estoque)
+        - Vehicle Wash Bay (Lava-Jato Agrícola)
+        - Colonial Farm Gate (Porteira Colonial)
+        - Outro / Other
+    validations:
+      required: true
+  - type: input
+    id: modversion
+    attributes:
+      label: "Versão do mod / Mod version"
+      placeholder: "1.0.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Plataforma / Platform"
+      options: [PC, Mac, PlayStation 5, Xbox Series]
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Modo de jogo / Game mode"
+      options: [Single player, Multiplayer (host), Multiplayer (cliente / client), Servidor dedicado / Dedicated server]
+    validations:
+      required: true
+  - type: input
+    id: map
+    attributes:
+      label: "Mapa / Map"
+      placeholder: "Riverbend Springs, Hutan Pantai, Zielonka, mapa de mod..."
+  - type: textarea
+    id: what
+    attributes:
+      label: "O que aconteceu? / What happened?"
+      description: "Passo a passo para reproduzir / Steps to reproduce"
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "O que era esperado? / What did you expect?"
+  - type: textarea
+    id: log
+    attributes:
+      label: "log.txt"
+      description: "Documentos\My Games\FarmingSimulator2025\log.txt – arraste o arquivo aqui / drag the file here"
+  - type: textarea
+    id: othermods
+    attributes:
+      label: "Outros mods ativos / Other active mods"
+      description: "Principalmente mods de script / Especially script mods"

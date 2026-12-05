@@ -1,0 +1,38 @@
+name: "💡 Sugestão / Suggestion"
+description: "Ideia de melhoria ou novo recurso / Improvement or feature idea"
+title: "[Sugestão] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: "Mod"
+      options:
+        - Coffee Workers (Trabalhadores Do Café)
+        - Olive Workers (Trabalhadores Da Azeitona)
+        - Orange Workers (Trabalhadores Da Laranja)
+        - Orange Orchard (Pomar de Laranja)
+        - Extra Factory Products (Mais Produtos Nas Fábricas)
+        - Factory Expansion (Ampliação De Fábricas)
+        - Lizard AgriFly X8 Drone
+        - Municipal Tax (Imposto Municipal)
+        - Pallet Conveyor (Esteira Transportadora)
+        - Precision Paint Brush (Pincel De Pintura De Precisão)
+        - Stock Alerts (Alertas De Estoque)
+        - Vehicle Wash Bay (Lava-Jato Agrícola)
+        - Colonial Farm Gate (Porteira Colonial)
+        - Outro / Other
+        - Ideia de mod novo / New mod idea
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Sua ideia / Your idea"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Por que seria útil? / Why would it help?"
+      description: "Se for algo da vida real, conte como funciona na fazenda / If it is real-world farming, explain how it works"
