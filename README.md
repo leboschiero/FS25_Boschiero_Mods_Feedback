@@ -17,6 +17,7 @@ Each live mod has its own repository. **Please send feedback there:**
 |---|---|---|
 | Agro Realistic | Agro Realista | https://github.com/leboschiero/FS25_AgroRealistic |
 | Farm Limit Manager | Gerenciador de Limites Agrícolas | https://github.com/leboschiero/FS25_FarmLimitManager |
+| Vehicle Wash Bay | Área de Lavagem de Veículos | https://github.com/leboschiero/FS25_VehicleWashBay |
 
 ## ⏳ Em breve / Coming soon
 
@@ -36,7 +37,6 @@ Mods under ModHub review. Until they get their own repository, feedback can be s
 | Pallet Conveyor | Esteira Transportadora | 1.0.0.0 |
 | Precision Paint Brush | Pincel De Pintura De Precisão | 1.0.0.0 |
 | Stock Alerts | Alertas De Estoque | 1.0.0.0 |
-| Vehicle Wash Bay | Lava-Jato Agrícola | 1.0.0.0 |
 | Colonial Farm Gate | Porteira Colonial | 1.0.0.0 |
 
 ---
